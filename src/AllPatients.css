@@ -1,0 +1,99 @@
+.patients-container {
+  padding: 40px;
+}
+
+.patients-container h2 {
+  color: #0b3954;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+thead {
+  background: #0b3954;
+  color: white;
+}
+
+thead th {
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+  background: #f7f7f7;
+}
+
+tbody td {
+  padding: 14px;
+  font-size: 14px;
+}
+
+/* Status Badges */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+  color: white;
+}
+
+.status.approved {
+  background: #1abc9c;
+}
+
+.status.rejected {
+  background: #e74c3c;
+}
+
+.status.pending {
+  background: #f1c40f;
+  color: black;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 12px;
+  border: none;
+  margin-right: 6px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn.approve {
+  background: #1abc9c;
+}
+
+.btn.reject {
+  background: #e74c3c;
+}
+
+.view-btn {
+  background: #0b3954;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.small-back-btn {
+  font-size: 40px;
+  color: #333;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.small-back-btn:hover {
+  color: #007bff;
+}
+

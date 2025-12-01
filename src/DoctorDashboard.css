@@ -1,0 +1,61 @@
+/* Table Styling */
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.patient-table th {
+  background: #054a91;
+  color: white;
+  padding: 14px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.patient-table td {
+  padding: 12px;
+  text-align: center;
+  color: #034078;
+  border-bottom: 1px solid #e6e6e6;
+  font-size: 15px;
+}
+
+/* Last row bottom border fix */
+.patient-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Hover effect */
+.patient-table tr:hover {
+  background: #eef6ff;
+}
+
+/* Action Button */
+.check-btn {
+  background: #0d942b;
+  color: white;
+  padding: 6px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.check-btn:hover {
+  background: #0a7d25;
+  transform: scale(1.05);
+}
+
+/* Empty Data */
+.no-data {
+  padding: 20px;
+  color: gray;
+  font-size: 16px;
+}

@@ -1,0 +1,174 @@
+/* ===== Full Page Light Blue Background ===== */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;                 /* Full screen */
+  width: 100%;
+  background-color: #b8c7db;     /* Light blue background */
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== White Clean Form Card ===== */
+.register-form {
+  width: 380px;
+  max-width: 90%;               /* Shrinks on small screens */
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 15px;
+  text-align: center;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.register-form h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ===== Inputs (full width, clean look) ===== */
+.register-form input,
+.register-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #d0d5dd;
+  background: #f8fafc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.register-form input:focus,
+.register-form textarea:focus {
+  border-color: #0077b6;
+  background: #ffffff;
+}
+
+/* Disable textarea resize */
+.register-form textarea {
+  resize: none;
+}
+
+/* Label for file */
+.file-label {
+  color: #003566;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* File input */
+input[type="file"] {
+  margin-bottom: 20px;
+}
+
+/* ===== Register Button ===== */
+.register-form button {
+  width: 100%;
+  background: #0077ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.register-form button:hover {
+  background: #005fcc;
+}
+
+/* ===== Login Link ===== */
+.link {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+.link a {
+  color: #0077ff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+
+/* =============================
+     RESPONSIVE BREAKPOINTS
+   ============================= */
+
+/* Tablets (portrait) */
+@media (max-width: 768px) {
+  .register-form {
+    width: 360px;
+    padding: 30px;
+  }
+
+  .register-form h2 {
+    font-size: 24px;
+  }
+
+  .register-form button {
+    font-size: 16px;
+  }
+}
+
+/* Small mobile (425px) */
+@media (max-width: 425px) {
+  .register-form {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .register-form h2 {
+    font-size: 22px;
+  }
+
+  .register-form input,
+  .register-form textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .register-form button {
+    font-size: 15px;
+    padding: 11px;
+  }
+}
+
+/* Very small mobile (375px / 320px) */
+@media (max-width: 360px) {
+  .register-form {
+    width: 92%;
+    padding: 20px;
+  }
+
+  .register-form h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .register-form input,
+  .register-form textarea {
+    padding: 9px 11px;
+    font-size: 14px;
+  }
+
+  .register-form button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}

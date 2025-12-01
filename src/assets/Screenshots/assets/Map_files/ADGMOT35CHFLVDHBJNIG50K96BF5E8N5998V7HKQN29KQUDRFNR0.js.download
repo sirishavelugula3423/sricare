@@ -1,0 +1,1 @@
+var configuration_map = {"notificationRuleList":[],"bpnRuleList":[{"optInType":"single","optInRule":"all","notificationId":"ODk4ODgzMTNmYTU3YzYxZTIzNzNmNWIzNDA4M2I3NzhmNzQ1NA==","whereTo":{"pageRuleCode":{"targetRule":"all","rules":[]}},"whenTo":{"timeOnPage":1}}],"config":{"enableNotification":true,"enableBpn":true}};
